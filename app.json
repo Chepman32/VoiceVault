@@ -1,0 +1,7 @@
+{
+  "name": "VoiceVault",
+  "displayName": "VoiceVault",
+  "version": "1.0.0",
+  "bundleId": "com.voicevault.app",
+  "description": "Production-ready voice recording app with gesture-first interactions"
+}
